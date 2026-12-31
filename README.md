@@ -2,7 +2,7 @@
 
 **Live site: [mayageva11.github.io](https://mayageva11.github.io)**
 
-Personal portfolio of a QA Automation Engineer - Playwright, TypeScript, and AI-integrated test tooling.
+Personal portfolio of a QA Automation Engineer who builds with AI - Playwright, TypeScript, and LLM-powered developer tools. Most recently built an 850-test E2E suite from scratch at AiGent. Open to QA automation and AI developer roles.
 
 ![Portfolio preview](assets/og-image.png)
 

@@ -399,8 +399,8 @@ if (aiDemo) {
    > inspect('Skill') and prints WHY it's good + PROOF I've used it. */
 
 const SKILL_INFO = {
-  'TypeScript':          { why: 'types catch whole bug classes at compile time - refactoring with confidence, APIs that document themselves', proof: 'FlakeHound is strict-mode TS end to end · daily language at Kissterra' },
-  'Playwright':          { why: 'auto-waiting assertions retry until the UI settles - flakiness engineered away, one API for 3 browser engines', proof: '234 tests in NexusQA · E2E suites at Kissterra · even this site was screenshot-verified with it' },
+  'TypeScript':          { why: 'types catch whole bug classes at compile time - refactoring with confidence, APIs that document themselves', proof: 'FlakeHound is strict-mode TS end to end · daily language at AiGent and Kissterra' },
+  'Playwright':          { why: 'auto-waiting assertions retry until the UI settles - flakiness engineered away, one API for 3 browser engines', proof: '850 E2E tests at AiGent · 234 tests in NexusQA · E2E suites at Kissterra · even this site was screenshot-verified with it' },
   'Node.js':             { why: 'one language across tests, tooling, and servers - no context switching, massive ecosystem', proof: 'FlakeHound CLI ships on Node 20+ · NexusQA and Job Dashboard backends' },
   'React':               { why: 'declarative components make UI state predictable - and testable', proof: 'Job Dashboard frontend · EduCare on React 19' },
   'Next.js':             { why: 'SSR, API routes, and file routing - a full-stack app in one coherent framework', proof: 'EduCare runs on Next.js 15 with JWT auth and MongoDB' },
@@ -417,11 +417,13 @@ const SKILL_INFO = {
   'Claude API':          { why: 'strong tool use and structured output - dependable enough to build product features on', proof: 'FlakeHound and NexusQA integrations' },
   'Prompt Engineering':  { why: 'prompts are specifications: full context, exact constraints, explicit do-nots, no invented facts', proof: 'reproducible AI behavior across all my AI-powered projects' },
   'Agentic Loops':       { why: 'generate → run → observe → refine - verification closes the loop, not vibes', proof: 'every UI change here was screenshot-verified at 3 viewport widths before shipping' },
+  'Multi-agent Workflows': { why: 'independent tasks run side by side - one agent writes tests while another digs into failures', proof: 'multiple agents in parallel at AiGent for test development, maintenance, and failure analysis' },
+  'Structured Outputs':  { why: 'the model answers in a schema your code can check, not prose you have to parse and hope', proof: 'FlakeHound: Claude API structured outputs validated with Zod, off-schema answers dropped' },
   'Cursor':              { why: 'AI pair-programming in the editor - test authoring and refactors at conversation speed', proof: 'daily automation workflow at Kissterra' },
-  'MCP':                 { why: 'a standard protocol wiring AI agents to real tools - git, browsers, databases', proof: 'MCP-Git for automated PR creation in my day job' },
+  'MCP':                 { why: 'a standard protocol wiring AI agents to real tools - git, browsers, databases', proof: 'MCP-Git for automated PR creation at Kissterra' },
   'Groq / Llama':        { why: 'near-instant open-model inference with a generous free tier - great for creative generation', proof: 'QuestForge\'s AI-generated quest scenes (~14,400 free requests/day)' },
   'LLM Integration':     { why: 'pluggable providers, graceful degradation, zero blind trust in model output', proof: 'FlakeHound\'s HypothesisProvider interface - Ollama or Claude behind one contract' },
-  'AI-assisted Testing': { why: 'AI drafts, tests verify - speed without surrendering correctness', proof: 'how I work every day, at Kissterra and in the open' },
+  'AI-assisted Testing': { why: 'AI drafts, tests verify - speed without surrendering correctness', proof: 'how I worked at AiGent and Kissterra, and in the open' },
   'ts-morph':            { why: 'programmatic AST edits that preserve formatting - refactor code the way a careful human would, never with regex', proof: 'FlakeHound\'s quarantine tags tests via surgical ts-morph edits, reviewable in a PR' },
   'JUnit XML':           { why: 'the one test-result format every runner and CI already emits - integrate everything, write zero plugins', proof: 'FlakeHound\'s only input: Jest, Playwright, pytest, and JUnit all speak it' }
 };
