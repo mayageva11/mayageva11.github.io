@@ -3689,3 +3689,43 @@ input:checked + .switch-slider::before {
 
 /* Contact is centred, so its title underline is too */
 .contact .section__title::after { margin-inline: auto; left: 0; right: 0; }
+
+/* ─── Line icons ─────────────────────────────────────────────── */
+.icon {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.release__icon .icon { width: 1.15rem; height: 1.15rem; }
+.flow__icon .icon,
+.ai-loop__core-icon .icon { margin-inline: auto; }
+.ai-loop__core-icon .icon { width: 1.9rem; height: 1.9rem; }
+
+/* ─── About: short story beside the skills ───────────────────── */
+.about__lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.4vw, 1.65rem);
+  line-height: 1.45;
+  color: var(--text);
+}
+.about__facts {
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border-hover);
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.about__skills .skill-hint { margin-bottom: 0.8rem; }
+.about__skills .skill-hint:not(:first-child) { margin-top: 1.6rem; }
+@media (min-width: 1024px) {
+  .about__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 4.5rem;
+    align-items: start;
+  }
+}
